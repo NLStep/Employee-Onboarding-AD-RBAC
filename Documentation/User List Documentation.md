@@ -1,6 +1,9 @@
 # User List
+
 Accounts as created on Day 3. Usernames are first initial + last name.
+
 | Name | Username | UPN | Department | Job Title | Group |
+| :--- | :--- | :--- | :--- | :--- | :--- |
 | David Chen | dchen | dchen@NMG.com | Finance | Finance Manager | Finance-Users |
 | Karen Mills | kmills | kmills@NMG.com | Finance | Finance Analyst | Finance-Users |
 | Robert Hayes | rhayes | rhayes@NMG.com | Finance | Payroll Specialist | Finance-Users |
@@ -16,4 +19,5 @@ Accounts as created on Day 3. Usernames are first initial + last name.
 | Jane Cooper | jcooper | jcooper@NMG.com | Operations | Operations Coordinator | Operations-Users |
 | Carlos Rivera | crivera | crivera@NMG.com | Operations | Facilities Supervisor | Operations-Users |
 | Natalie Ross | nross | nross@NMG.com | Operations | Scheduling Coordinator | Operations-Users |
+
 Update: Jane Cooper was moved to the HR OU and HR-Users on Day 4 (ticket NMG-0047).

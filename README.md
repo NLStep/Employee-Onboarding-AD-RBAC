@@ -1,6 +1,6 @@
 # Basic Employee Onboarding (AD)(RBAC)
 
-**Created by:** N Stephenson
+**Created by:** N Step
 
 A hands-on home lab based on a fictional company, Northstar Medical Group. I completed it as part of the TotalThreat 7-Day Challenge.
 

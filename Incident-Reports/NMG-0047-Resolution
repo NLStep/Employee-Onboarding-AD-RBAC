@@ -1,0 +1,19 @@
+Ticket number: NMG-0047
+Affected user: Jane Cooper (jcooper@NMG.com)
+
+Issue reported: Unable to access HR shared resources. Desktop policies and mapped drives differ from teammates.
+
+Root cause:
+1. Wrong security group. Jane was in Operations-Users instead of HR-Users, so she did not have HR's access. This caused the Access Denied errors.
+2. Wrong OU. Jane's account was in the Operations OU instead of the HR OU, so she was getting Operations settings. This caused the different desktop policies and mapped drives.
+
+Fix applied:
+1. Moved Jane's account from the Operations OU to the HR OU so she gets HR's settings.
+2. Removed Jane from Operations-Users and added her to HR-Users so she has HR's access and no longer has Operations' access.
+
+Verification:
+Confirmed in Active Directory that Jane's account is in the HR OU with her teammates, and that her Member Of tab lists HR-Users and not Operations-Users.
+Jane should sign out and back in for the changes to take effect.
+
+Date resolved: 12/28/2026
+Resolved by: N Step, IT New Hire

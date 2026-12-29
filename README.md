@@ -2,7 +2,7 @@
 
 **Created by:** N Step
 
-A hands-on home lab based on a fictional company, Northstar Medical Group. I completed it as part of the TotalThreat 7-Day Challenge.
+A hands-on home lab based on a fictional company, Northstar Medical Group.
 
 ## Problem Statement
 Northstar Medical Group's IT environment had been poorly managed by an outside provider (MSP). There was no clear structure for users, departments, or access. Accounts were handled manually, which led to mistakes and inconsistent access. For a healthcare company, not controlling who can reach sensitive data is also a HIPAA risk.
